@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-stamp-mission",
+  "kind": "stamp_mission",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-stamp-mission/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-stamp-mission/",
+  "status": "ready"
+}
